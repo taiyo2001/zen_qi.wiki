@@ -1,6 +1,7 @@
 Welcome to the zen_qi wiki!
 
 ### プロジェクト概要
+Qiita複製
 2024 winter SGCの事前提出課題
 
 
