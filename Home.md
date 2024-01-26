@@ -9,8 +9,8 @@ railsで完結させたプロジェクト<sup>※1</sup>であるため、node.j
 
 ※1本プロジェクトではrailsで完結させることが要件なので、バックエンドとフロントエンドを分けて開発することは不可.
 
-* JS
+* JS. 
 import-rails - stimulasで記述.
 
-* CSS
+* CSS. 
 tainlwindcss-rails - tainlwindcssで記述.
